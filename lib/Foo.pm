@@ -56,7 +56,7 @@ This source is in Github:
 
 =head1 COPYRIGHT AND LICENSE
 
-Copyright © «= $year », «= $author_name », All Rights Reserved.
+Copyright © «= $year »-«= $year », «= $author_name », All Rights Reserved.
 
 You may redistribute this under the terms of the Artistic License 2.0.
 
