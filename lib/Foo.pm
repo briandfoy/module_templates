@@ -46,9 +46,9 @@ sub init {
 
 =head1 SOURCE AVAILABILITY
 
-This source is in Github:
+This source is in GitHub:
 
-	http://github.com/«== $github_user »/«== $repo_name »
+	https://github.com/«== $github_user »/«== $repo_name »
 
 =head1 AUTHOR
 
